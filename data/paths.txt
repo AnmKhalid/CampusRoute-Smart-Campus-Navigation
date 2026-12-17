@@ -1,0 +1,15 @@
+# Sample schematic paths: from_id|to_id|distance_meters; all connections are bidirectional
+1|2|180
+1|8|240
+2|3|160
+2|7|220
+3|4|210
+3|9|190
+4|5|170
+4|6|230
+5|10|260
+6|9|140
+6|10|210
+7|9|250
+8|7|280
+9|4|200

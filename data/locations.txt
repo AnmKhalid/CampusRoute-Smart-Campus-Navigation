@@ -1,0 +1,11 @@
+# Sample schematic locations: id|name|category|x|y
+1|Main Gate|Entrance|80|350
+2|Administration Block|Administrative|260|180
+3|Central Library|Library|470|130
+4|Computer Science Block|Academic|720|180
+5|Engineering Block|Academic|900|360
+6|Student Cafeteria|Facility|650|500
+7|Main Hostel|Residential|300|560
+8|Sports Complex|Facility|80|590
+9|Medical Centre|Medical|470|390
+10|Transport Office|Transport|900|600
